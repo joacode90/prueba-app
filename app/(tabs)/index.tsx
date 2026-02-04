@@ -20,6 +20,7 @@ export default function HomeScreen() {
       <ThemedView style={styles.titleContainer}>
         <ThemedText type="title">Bienvenidos</ThemedText>
         <Text>Curso de React Native con Expo</Text>
+        <Text>Contenido</Text>
         <HelloWave />
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
